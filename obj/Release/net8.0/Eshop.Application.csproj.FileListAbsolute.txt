@@ -1,0 +1,15 @@
+E:\Record\OnlineShop\Source\Shop Source\Eshop\Eshop.Application\bin\Release\net8.0\Eshop.Application.deps.json
+E:\Record\OnlineShop\Source\Shop Source\Eshop\Eshop.Application\bin\Release\net8.0\Eshop.Application.dll
+E:\Record\OnlineShop\Source\Shop Source\Eshop\Eshop.Application\bin\Release\net8.0\Eshop.Application.pdb
+E:\Record\OnlineShop\Source\Shop Source\Eshop\Eshop.Application\bin\Release\net8.0\Eshop.Data.dll
+E:\Record\OnlineShop\Source\Shop Source\Eshop\Eshop.Application\bin\Release\net8.0\Eshop.Data.pdb
+E:\Record\OnlineShop\Source\Shop Source\Eshop\Eshop.Application\obj\Release\net8.0\Eshop.Application.csproj.AssemblyReference.cache
+E:\Record\OnlineShop\Source\Shop Source\Eshop\Eshop.Application\obj\Release\net8.0\Eshop.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\Record\OnlineShop\Source\Shop Source\Eshop\Eshop.Application\obj\Release\net8.0\Eshop.Application.AssemblyInfoInputs.cache
+E:\Record\OnlineShop\Source\Shop Source\Eshop\Eshop.Application\obj\Release\net8.0\Eshop.Application.AssemblyInfo.cs
+E:\Record\OnlineShop\Source\Shop Source\Eshop\Eshop.Application\obj\Release\net8.0\Eshop.Application.csproj.CoreCompileInputs.cache
+E:\Record\OnlineShop\Source\Shop Source\Eshop\Eshop.Application\obj\Release\net8.0\Eshop.Ap.E02EDF22.Up2Date
+E:\Record\OnlineShop\Source\Shop Source\Eshop\Eshop.Application\obj\Release\net8.0\Eshop.Application.dll
+E:\Record\OnlineShop\Source\Shop Source\Eshop\Eshop.Application\obj\Release\net8.0\refint\Eshop.Application.dll
+E:\Record\OnlineShop\Source\Shop Source\Eshop\Eshop.Application\obj\Release\net8.0\Eshop.Application.pdb
+E:\Record\OnlineShop\Source\Shop Source\Eshop\Eshop.Application\obj\Release\net8.0\ref\Eshop.Application.dll
